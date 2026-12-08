@@ -4,6 +4,7 @@ import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { SmoothScrollProvider } from "@/components/smooth-scroll-provider";
+import { HideOnGarage } from "@/components/hide-on-garage";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -55,7 +56,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SmoothScrollProvider>
           <Navbar />
           <main>{children}</main>
-          <Footer />
+          <HideOnGarage>
+            <Footer />
+          </HideOnGarage>
         </SmoothScrollProvider>
       </body>
     </html>

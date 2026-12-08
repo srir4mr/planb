@@ -12,6 +12,7 @@ import { cn } from "@/lib/utils";
 const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/marketplace", label: "Marketplace" },
+  { href: "/garage", label: "Garage" },
   { href: "/upcoming-rides", label: "Upcoming Rides" },
   { href: "/previous-rides", label: "Previous Rides" },
   { href: "/gallery", label: "Gallery" },
@@ -45,6 +46,9 @@ export function Navbar() {
   useEffect(() => {
     document.documentElement.style.overflow = open ? "hidden" : "";
   }, [open]);
+
+  // The garage PWA has its own app shell.
+  if (pathname?.startsWith("/garage")) return null;
 
   return (
     <header
