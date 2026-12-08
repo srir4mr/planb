@@ -1,0 +1,30 @@
+{
+  "catalog_version": 1,
+  "models": [
+    {
+      "id": "ducati-panigale-v4",
+      "brand": "Ducati",
+      "model": "Panigale V4",
+      "year_from": 2018,
+      "year_to": null,
+      "fuel": "petrol",
+      "source_ref": "SAMPLE ONLY — replace with Owner's manual page reference before launch",
+      "intervals": [
+        { "item_code": "periodic_service", "interval_km": 12000, "interval_months": 12 },
+        { "item_code": "engine_oil", "interval_km": 12000, "interval_months": 12 },
+        { "item_code": "oil_filter", "interval_km": 12000, "interval_months": 12 },
+        { "item_code": "air_filter", "interval_km": 24000, "interval_months": 24 },
+        { "item_code": "spark_plug", "interval_km": 24000, "interval_months": 24 },
+        { "item_code": "chain_lube", "interval_km": 500, "interval_months": null },
+        { "item_code": "chain_kit", "interval_km": 20000, "interval_months": null },
+        { "item_code": "brake_pads_front", "interval_km": 12000, "interval_months": null },
+        { "item_code": "brake_pads_rear", "interval_km": 15000, "interval_months": null },
+        { "item_code": "brake_fluid", "interval_km": null, "interval_months": 24 },
+        { "item_code": "tyre_front", "interval_km": 8000, "interval_months": 60 },
+        { "item_code": "tyre_rear", "interval_km": 5000, "interval_months": 60 },
+        { "item_code": "coolant", "interval_km": null, "interval_months": 48 },
+        { "item_code": "battery", "interval_km": null, "interval_months": 36 }
+      ]
+    }
+  ]
+}
